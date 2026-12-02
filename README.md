@@ -6,7 +6,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/TylorDuong) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/tylorduong_dev) 
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=tylorduong&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=tylorduong&theme=tokyonight&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=tylorduong&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
