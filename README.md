@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m @TylorDuong<br>👀 I’m interested in game development, full-stack development, and AI.<br>🌱 I’m currently a third year CS student at ASU.<br>Founder @ shelfsmart.cc<br>Building @ yber.ai<br>Games @ https://underscoreturt.itch.io/<br>My portfolio >> tylorduong.github.io
+👋 Hi, I’m @TylorDuong<br>👀 I’m interested in game development, full-stack development, and AI.<br>🌱 I’m currently a third year CS student at ASU.<br>Founder @ shelfsmart.cc<br>Building @ yber.ai<br>Games @ https://underscoreturt.itch.io/<br>My portfolio >> https://tylorduong.dev
 
 
 ## 🌐 Socials:
